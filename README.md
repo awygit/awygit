@@ -8,7 +8,7 @@
   
   
 <p align='center'>
-  A girl passionate about studying and learning from Aracaju, Brazil.<br></br>
+  A girl passionate about studying & learning.<br></br>
   </p>
   
   
@@ -23,7 +23,7 @@ const awy = {
     
     /*|🎓 I graduated in Graphic Design 🎨 and currently work with computer maintenance. 
       | My curiosity and willingness to learn brought me to the world of programming. 
-      | Therefore, my focus is to learn development languages (mainly frontend / mobile) 
+      | Therefore, my focus is to learn development languages (mainly frontend) 
       | and in the future to enter the industry and change my field of work. */
 
     pronouns: "She" | "Her",
@@ -32,20 +32,20 @@ const awy = {
     
     technologies: {
         frontEnd: 5% loading
-        DevMobile: 3% loading
         UX/UI:  15% loading  
     },
     
-    currentFocus: "WebDevelopment", "MobileDevelopment", "UX/UI" ; 
-    currentLearning: "UX/UI - How Education",
-   [100% completed] "System Analysis and Development at Federal Institute of Sergipe" 
+    currentFocus: "WebDevelopment", "UX/UI" ; 
+    currentLearning: "UX/UI ",
+   [100% completed] "System Analysis and Development at Federal Institute of Sergipe"
+   [100% completed] "Graphic Design at UNIT (Tiradentes University)" 
     
 };
 ```
 <br>
   
 
-   💻 My workspace<br/><br/>
+   💻 Workspace<br/><br/>
   <img src="https://img.shields.io/badge/windows-%230078D6.svg?&style=for-the-badge&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/Intel-Core_i7_8th-0071C5?style=for-the-badge&logo=intel&logoColor=white" />
   <img src="https://img.shields.io/badge/RAM-16GB-%230071C5.svg?&style=for-the-badge&logoColor=white" />
@@ -66,8 +66,7 @@ const awy = {
     <img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />        
   </a>&nbsp;&nbsp;
   </center>
-  <a href="https://www.linkedin.com/in/amayrs" alt="Linkedin">
-    <img src="https://img.shields.io/badge/-Linkedin-1C1C1C?style=for-the-badge&logo=Linkedin&logoColor=00FFFF&link=https://www.linkedin.com/in/amayrs"/>
+ 
   
 
 

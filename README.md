@@ -2,7 +2,7 @@
 
 
 <h2 align='center'>
- Hi there 👋, I'm amayr a.k.a Awy
+ Hi there 👋, I'm Awy
 </h2>
 
   
@@ -16,40 +16,93 @@
   <img src="https://thelonelytribalist.files.wordpress.com/2015/08/nointernet_dinogame_gif.gif?w=412&h=124&crop=1" /> </p><br></br>
   
   
- 
+
 ```javascript
-
 const awy = {
-    
-    /*|🎓 I graduated in Graphic Design 🎨 and currently work with computer maintenance. 
-      | My curiosity and willingness to learn brought me to the world of programming. 
-      | Therefore, my focus is to learn development languages (mainly frontend) 
-      | and in the future to enter the industry and change my field of work. */
 
-    pronouns: "She" | "Her",
-    iLike: ["cats", "technology", "games", "coffee", "movies", "Marvel", "DCcomics"],
+    /*| 🎓 Graphic Designer and Systems Analysis and Development graduate.
+      | Currently working with IT maintenance, Help Desk and systems support.
+      | My journey in technology started with design and grew into
+      | a passion for programming and digital experiences.
+      |
+      | I enjoy understanding how users think and interact with systems,
+      | combining technical knowledge with a UX/UI perspective.
+      |
+      | Currently exploring Vibe Coding, Cybersecurity, Ethical Hacking
+      | and Artificial Intelligence.
+      | Always curious, always learning, always building. */
+
+    pronouns: ["She", "Her"],
+
+    iLike: [
+        "cats",
+        "technology",
+        "games",
+        "coffee",
+        "movies",
+        "Marvel",
+        "DC Comics"
+    ],
+
     iDontLike: ["tea", "cigarettes", "noise"],
-    
+
+    professionalExperience: [
+        "IT Maintenance",
+        "Help Desk",
+        "Systems Support"
+    ],
+
     technologies: {
-        frontEnd: 5% loading
-        UX/UI:  15% loading  
+        frontEnd: "Learning",
+        uxUi: "Always exploring",
+        vibeCoding: "Exploring",
+        cybersecurity: "Learning",
+        ethicalHacking: "Exploring",
+        artificialIntelligence: "Exploring"
     },
-    
-    currentFocus: "WebDevelopment", "UX/UI" ; 
-    currentLearning: "UX/UI ",
-   [100% completed] "System Analysis and Development at Federal Institute of Sergipe"
-   [100% completed] "Graphic Design at UNIT (Tiradentes University)" 
-    
+
+    currentFocus: [
+        "Vibe Coding",
+        "Cybersecurity",
+        "Ethical Hacking",
+        "Artificial Intelligence",
+        "UX/UI"
+    ],
+
+    currentLearning: [
+        "AI-powered development",
+        "Cybersecurity",
+        "Ethical Hacking",
+        "Vibe Coding"
+    ],
+
+    education: {
+        degree1: {
+            title: "Systems Analysis and Development",
+            institution: "Federal Institute of Sergipe",
+            status: "Undergraduate degree completed"
+        },
+
+        degree2: {
+            title: "Graphic Design",
+            institution: "UNIT - Tiradentes University",
+            status: "Undergraduate degree completed"
+        }
+    },
+
+    mindset: "Always curious, always learning."
+
 };
 ```
 <br>
-  
+  <br>
 
    💻 Workspace<br/><br/>
-  <img src="https://img.shields.io/badge/windows-%230078D6.svg?&style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Intel-Core_i7_8th-0071C5?style=for-the-badge&logo=intel&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAM-16GB-%230071C5.svg?&style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/nvidia-gtx%201060-%2376B900.svg?&style=for-the-badge&logo=nvidia&logoColor=white" />
+   <img src="https://img.shields.io/badge/ACER-NITRO%20V15-f41818?style=flat-square&labelColor=white&logo=acer" alt="Badge">
+  <img src="https://img.shields.io/badge/WINDOWS-11-545454?style=flat-square&labelColor=0675c5" alt="Badge">
+  <img src="https://img.shields.io/badge/INTEL-CORE%20I7%2013TH%20Gen-0675c5?style=flat-square&labelColor=545454&logo=intel" alt="Badge">
+  <img src="https://img.shields.io/badge/RAM-16GB-545454?style=flat-square&labelColor=0675c5" alt="Badge">
+ <img src="https://img.shields.io/badge/NVIDIA-GTX%204050-74bc04?style=flat-square&labelColor=545454&logo=nvidia&logoSize=auto" alt="Badge">
 </p>
 
 
@@ -58,13 +111,8 @@ const awy = {
 
 🔍 Find me in:
   
-  <img src=https://dcbadge.vercel.app/api/shield/279705509739626508>
-  <a href="https://t.me/awygit">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>&nbsp;&nbsp;
-  <a href="https://instagram.com/awylabs">
-    <img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />        
-  </a>&nbsp;&nbsp;
+  
+<img src="https://img.shields.io/badge/DISCORD-CALLMEAWY-white?style=flat-square&labelColor=5b64f3&logo=discord&logoColor=white" alt="Badge">
   </center>
  
   

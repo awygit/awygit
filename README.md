@@ -155,7 +155,7 @@ mindset: "Always curious, always learning."
 
 <p>
   <img src="https://img.shields.io/badge/DISCORD-CALLMEAWY-white?style=flat-square&labelColor=5b64f3&logo=discord&logoColor=white" alt="Discord">
-  <img src="https://img.shields.io/badge/SPOTIFY-!%20a%20%E2%98%86-white?style=flat-square&labelColor=green&logo=spotify&logoColor=white&link=https%3A%2F%2Fopen.spotify.com%2Fuser%2Fbangsster%3Fsi%3D74e4dca4350b497f&link=https%3A%2F%2Fopen.spotify.com%2Fuser%2Fbangsster%3Fsi%3D74e4dca4350b497f" alt="Badge">
+  <img src="https://img.shields.io/badge/SPOTIFY-BANGSSTER-white?style=flat-square&labelColor=green&logo=spotify&logoColor=white&link=https%3A%2F%2Fopen.spotify.com%2Fuser%2Fbangsster%3Fsi%3D74e4dca4350b497f" alt="Badge">
 </p>
 
 ---

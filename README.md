@@ -1,50 +1,36 @@
 
-
-
-<h2 align='center'>
- Hi there 👋, I'm Awy
+<h2 align="center">
+  Hi there 👋, I'm Awy
 </h2>
 
-  
-  
-<p align='center'>
-  A girl passionate about studying & learning.<br></br>
-  </p>
-  
-  
- <p align='center'> 
-  <img src="https://thelonelytribalist.files.wordpress.com/2015/08/nointernet_dinogame_gif.gif?w=412&h=124&crop=1" /> </p><br></br>
-  
-  
+<p align="center">
+  A girl passionate about studying & learning.
+</p>
+
+<p align="center">
+  <img src="https://thelonelytribalist.files.wordpress.com/2015/08/nointernet_dinogame_gif.gif?w=412&h=124&crop=1" alt="Dinosaur offline game" />
+</p>
 
 ```javascript
 const awy = {
 
-    /*| 🎓 Graphic Designer and Systems Analysis and Development graduate.
-      | Currently working with IT maintenance, Help Desk and systems support.
-      | My journey in technology started with design and grew into
-      | a passion for programming and digital experiences.
-      |
-      | I enjoy understanding how users think and interact with systems,
-      | combining technical knowledge with a UX/UI perspective.
-      |
-      | Currently exploring Vibe Coding, Cybersecurity, Ethical Hacking
-      | and Artificial Intelligence.
-      | Always curious, always learning, always building. */
+    /*
+     | 🎓 Graphic Designer and Systems Analysis and Development graduate.
+     | Currently working with IT maintenance, Help Desk and systems support.
+     |
+     | My journey in technology started with design and grew into
+     | a passion for programming and digital experiences.
+     |
+     | I enjoy understanding how users think and interact with systems,
+     | combining technical knowledge with a UX/UI perspective.
+     |
+     | Currently exploring Vibe Coding, Cybersecurity, Ethical Hacking
+     | and Artificial Intelligence.
+     |
+     | Always curious, always learning, always building.
+     */
 
     pronouns: ["She", "Her"],
-
-    iLike: [
-        "cats",
-        "technology",
-        "games",
-        "coffee",
-        "movies",
-        "Marvel",
-        "DC Comics"
-    ],
-
-    iDontLike: ["tea", "cigarettes", "noise"],
 
     professionalExperience: [
         "IT Maintenance",
@@ -69,13 +55,6 @@ const awy = {
         "UX/UI"
     ],
 
-    currentLearning: [
-        "AI-powered development",
-        "Cybersecurity",
-        "Ethical Hacking",
-        "Vibe Coding"
-    ],
-
     education: {
         degree1: {
             title: "Systems Analysis and Development",
@@ -88,61 +67,111 @@ const awy = {
             institution: "UNIT - Tiradentes University",
             status: "Undergraduate degree completed"
         }
-    },
-
-    mindset: "Always curious, always learning."
+    }
 
 };
 ```
-<br>
-  <br>
 
-   💻 Workspace<br/><br/>
-   <img src="https://img.shields.io/badge/ACER-NITRO%20V15-f41818?style=flat-square&labelColor=white&logo=acer" alt="Badge">
-  <img src="https://img.shields.io/badge/WINDOWS-11-545454?style=flat-square&labelColor=0675c5" alt="Badge">
-  <img src="https://img.shields.io/badge/INTEL-CORE%20I7%2013TH%20Gen-0675c5?style=flat-square&labelColor=545454&logo=intel" alt="Badge">
-  <img src="https://img.shields.io/badge/RAM-16GB-545454?style=flat-square&labelColor=0675c5" alt="Badge">
- <img src="https://img.shields.io/badge/NVIDIA-GTX%204050-74bc04?style=flat-square&labelColor=545454&logo=nvidia&logoSize=auto" alt="Badge">
+---
+
+### ♡ A little more about me
+
+<details>
+<summary>♡ iLike — click to discover</summary>
+
+<br>
+
+```javascript
+iLike: [
+    "cats",
+    "technology",
+    "games",
+    "coffee",
+    "movies",
+    "Marvel",
+    "DC Comics"
+]
+```
+
+</details>
+
+<details>
+<summary>✕ iDontLike — click to discover</summary>
+
+<br>
+
+```javascript
+iDontLike: [
+    "tea",
+    "cigarettes",
+    "noise"
+]
+```
+
+</details>
+
+<details>
+<summary>📚 currentLearning — click to discover</summary>
+
+<br>
+
+```javascript
+currentLearning: [
+    "AI-powered development",
+    "Cybersecurity",
+    "Ethical Hacking",
+    "Vibe Coding"
+]
+```
+
+</details>
+
+<details>
+<summary>✧ mindset — click to discover</summary>
+
+<br>
+
+```javascript
+mindset: "Always curious, always learning."
+```
+
+</details>
+
+---
+
+### 💻 Workspace
+
+<p>
+  <img src="https://img.shields.io/badge/ACER-NITRO%20V15-f41818?style=flat-square&labelColor=white&logo=acer" alt="Acer Nitro V15">
+  <img src="https://img.shields.io/badge/WINDOWS-11-545454?style=flat-square&labelColor=0675c5" alt="Windows 11">
+  <img src="https://img.shields.io/badge/INTEL-CORE%20I7%2013TH%20Gen-0675c5?style=flat-square&labelColor=545454&logo=intel" alt="Intel Core i7">
+  <img src="https://img.shields.io/badge/RAM-16GB-545454?style=flat-square&labelColor=0675c5" alt="16GB RAM">
+  <img src="https://img.shields.io/badge/NVIDIA-GTX%204050-74bc04?style=flat-square&labelColor=545454&logo=nvidia&logoSize=auto" alt="NVIDIA GTX 4050">
 </p>
 
+---
 
+### 🔍 Find me in
 
-<br/><br/>
+<p>
+  <img src="https://img.shields.io/badge/DISCORD-CALLMEAWY-white?style=flat-square&labelColor=5b64f3&logo=discord&logoColor=white" alt="Discord">
+</p>
 
-🔍 Find me in:
-  
-  
-<img src="https://img.shields.io/badge/DISCORD-CALLMEAWY-white?style=flat-square&labelColor=5b64f3&logo=discord&logoColor=white" alt="Badge">
-  </center>
- 
-  
+---
 
+### 📊 GitHub Stats
 
+<p align="center">
+  <a href="https://github.com/awygit/">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=awygit&hide=html&layout=compact&theme=dark" alt="Top Languages">
+  </a>
+</p>
 
-
-
-______________________________________________________________________________________________________________________________________________________
-
-
-  [![awygit](https://github-readme-stats.vercel.app/api/top-langs/?username=awygit&hide=html&layout=compact&theme=dark)](https://github.com/awygit/)
- 
-
-______________________________________________________________________________________________________________________________________________________
- 
-
-![](https://komarev.com/ghpvc/?username=awygit&color=blueviolet)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=awygit&color=blueviolet" alt="Profile views">
+</p>
 
 <!--
-**awygit/awygit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+**awygit/awygit** is a special repository because its README.md
+appears on your GitHub profile.
 -->
